@@ -1,2 +1,5 @@
 # HR_EMPLOYEES_ANALYSICS
 THIS IS MY HR EMPLYEES ANALYSICS PROJECT
+
+## EXCEL _  SQL _  PTHON _ AI  +   ALL FILES PICS ^^^^^^^^^^^^
+![My Data Analytics Project](MM.png)
