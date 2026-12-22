@@ -51,5 +51,4 @@ Many employees were leaving the company, and hiring new people costs time and mo
 - 📈 Power BI file: `HR POWR BI.pbix` (in this repo)
 
 ## 👤 Author
-
-**Abdulwahab** · [LinkedIn](https://www.linkedin.com/in/abdulwahab-space/) · abdulwahab.space@gmail.com
+**Abdulwahab** · [LinkedIn](https://www.linkedin.com/in/abdulwahab-space) · abdulwahab.space@gmail.com
