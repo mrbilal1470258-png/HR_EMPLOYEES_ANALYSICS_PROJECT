@@ -53,5 +53,3 @@ Many employees were leaving the company, and hiring new people costs time and mo
 ## 👤 Author
 
 **Abdulwahab** · [LinkedIn](https://www.linkedin.com/in/abdulwahab-space) · abdulwahab.space@gmail.com_EMPLOYEES_ANALYSICS
-
-THIS IS MY HR EMPLYEES ANALYSICS PROJECT
